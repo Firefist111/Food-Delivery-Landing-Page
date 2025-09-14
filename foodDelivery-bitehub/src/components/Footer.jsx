@@ -95,13 +95,9 @@ const Footer = () => {
           </ul>
         </div>
       </div>
-
-      {/* Bottom line */}
-      <div className="text-center text-sm text-gray-500 border-t mt-4 pt-4">
-        @copyright developed by champion programmers | All rights reserved
-      </div>
     </footer>
   );
 };
+
 
 export default Footer;
